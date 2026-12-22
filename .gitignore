@@ -1,0 +1,26 @@
+# Keil MDK build outputs
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.hex
+*.axf
+*.o
+*.crf
+*.d
+*.lst
+*.map
+*.dep
+*.lnp
+*.sct
+*.iex
+*_build_log.htm
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
